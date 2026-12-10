@@ -160,7 +160,8 @@
     "alt_fr": "Le grand écart des CEO entre équipes et investisseurs",
     "alt_en": "The CEO gap between teams and investors",
     "excerpt_fr": "D'expérience, l'entrée d'un investisseur financier est le moment où beaucoup de CEOs réalisent qu'ils ne connaissaient pas toutes les règles du jeu. Financement, contrats, management package, mécanique de sortie : ces quatre dimensions structurent une grande partie du dialogue entre un CEO et son investisseur.",
-    "excerpt_en": "In my experience, the arrival of a financial investor is often when many CEOs realise they did not know all the rules of the game. Financing, contracts, management package, exit mechanics: these four dimensions shape much of the dialogue between a CEO and their investor."
+    "excerpt_en": "In my experience, the arrival of a financial investor is often when many CEOs realise they did not know all the rules of the game. Financing, contracts, management package, exit mechanics: these four dimensions shape much of the dialogue between a CEO and their investor.",
+    "pinned": true
   },
   {
     "slug_fr": "gouvernance-ia-portefeuille-actifs",
@@ -215,5 +216,24 @@
     "alt_en": "Illustration: a CEO splits her time between the quarter's priorities and her team's requests",
     "excerpt_fr": "Les urgences arrivent avec un demandeur, les priorités stratégiques rarement. Comparer deux semaines d'agenda aux priorités du trimestre mesure l'écart, et les arbitrages qui permettent de le réduire.",
     "excerpt_en": "Urgent matters arrive with someone asking, strategic priorities rarely do. Comparing two weeks of calendar with the quarter's priorities measures the gap, and the trade-offs that close it."
+  },
+  {
+    "slug_fr": "selectivite-clients-cout-de-service",
+    "slug_en": "client-selectivity-cost-to-serve",
+    "title_fr": "Choisir les clients qu'on cesse de servir relève de la stratégie.",
+    "subtitle_fr": "Le cas Nexans et une méthode en deux questions pour revoir son portefeuille selon ce que chaque client coûte à servir.",
+    "title_en": "Choosing which clients to stop serving is a strategic decision.",
+    "subtitle_en": "The Nexans case and a two-question method to review a client portfolio by what each client costs to serve.",
+    "tags_fr": "Stratégie · Performance · Finance",
+    "tags_en": "Strategy · Performance · Finance",
+    "date_fr": "10 déc. 2026",
+    "date_en": "Dec 10, 2026",
+    "image_fr": "/assets/illus-selectivite-clients.jpg",
+    "image_en": "/assets/illus-selectivite-clients.jpg",
+    "alt_fr": "Illustration : un dirigeant et sa directrice financière examinent le portefeuille clients selon la valeur nette et la complexité à servir",
+    "alt_en": "Illustration: a CEO and his CFO review the client portfolio by net value and complexity to serve",
+    "excerpt_fr": "La marge brute ignore ce que chaque client coûte à servir. Le cas Nexans, qui a renoncé à 13 000 clients sur 17 000, et une méthode en deux questions pour décider qui développer et qui cesser de servir.",
+    "excerpt_en": "Gross margin ignores what each client costs to serve. The Nexans case, which dropped 13,000 of 17,000 clients, and a two-question method to decide whom to develop and whom to stop serving.",
+    "draft": true
   }
 ]

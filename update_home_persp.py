@@ -97,7 +97,9 @@ def en_file_exists(article):
 def main():
     articles = [a for a in json.loads(JSON_PATH.read_text(encoding="utf-8")) if not a.get("draft")]
     # A date egale, l'entree la plus loin dans le JSON (la plus recente) passe devant.
-    top3 = [a for _, a in sorted(enumerate(articles), key=lambda ia: (parse_date(ia[1]), ia[0]), reverse=True)][:3]
+    top3 = [a for _, a in sorted(enumerate(articles), key=lambda ia: (parse_date(ia[1]), ia[0]), reverse=True)]
+    # Un article marque "pinned" dans perspectives.json passe en tete (decision de Robin du 2026-12-10).
+    top3 = ([a for a in top3 if a.get("pinned")] + [a for a in top3 if not a.get("pinned")])[:3]
 
     print("3 articles selectionnes (les plus recents) :")
     for a in top3:

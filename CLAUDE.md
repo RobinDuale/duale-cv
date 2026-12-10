@@ -158,6 +158,8 @@ Chaque article utilise un titre en deux niveaux visuels :
 Le dernier article du JSON est affiché en première position dans la grille.  
 Si un article est ajouté ou si une date est modifiée, vérifier que l'ordre chronologique est respecté dans le tableau.
 
+**Article épinglé (`"pinned": true`), depuis le 2026-12-10, décision de Robin** : une entrée portant `"pinned": true` passe en tête, quelle que soit sa date, sur les cartes de l'accueil (`update_home_persp.py`), dans la grille des pages Perspectives (`persp-nav.js`) et dans le bloc « derniers articles » (`persp-teaser.js`). Les liens précédent et suivant des articles gardent l'ordre chronologique. Épinglé aujourd'hui : `haut-de-bilan-ceo-investisseur`. Pour le retirer, supprimer le champ puis relancer `python update_home_persp.py`.
+
 ---
 
 ## Modes de conversation éditoriaux — IDÉATION et RÉDACTION

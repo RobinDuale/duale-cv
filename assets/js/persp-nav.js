@@ -36,9 +36,12 @@
     var excerptKey  = 'excerpt_'  + lang;
     var readLabel   = lang === 'fr' ? "Lire l'article" : 'Read article';
 
+    // Ordre : article(s) "pinned" en tete, puis du plus recent au plus ancien.
+    var ordered = articles.slice().reverse();
+    ordered = ordered.filter(function (a) { return a.pinned; }).concat(ordered.filter(function (a) { return !a.pinned; }));
     var html = '';
-    for (var i = articles.length - 1; i >= 0; i--) {
-      var a = articles[i];
+    for (var i = 0; i < ordered.length; i++) {
+      var a = ordered[i];
       var sub = a[subtitleKey] || '';
       var titleHtml = a[titleKey] + (sub ? '<br><em>' + sub + '</em>' : '');
       var staleAttr = (window.isDateStale && window.isDateStale(a.date_en)) ? ' hidden' : '';

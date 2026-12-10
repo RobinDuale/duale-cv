@@ -27,7 +27,9 @@
     .then(function (r) { return r.json(); })
     .then(function (articles) {
       var published = articles.filter(function (a) { return !a.draft; });
-      var last3 = published.slice(-3).reverse();
+      // Article(s) "pinned" en tete, puis les plus recents.
+      var recent = published.slice().reverse();
+      var last3 = recent.filter(function (a) { return a.pinned; }).concat(recent.filter(function (a) { return !a.pinned; })).slice(0, 3);
 
       var slugKey     = 'slug_'     + lang;
       var titleKey    = 'title_'    + lang;
