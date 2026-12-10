@@ -90,13 +90,13 @@ Utiliser `class="nav-link active"` sur le lien Perspectives pour tous les nouvea
 
 ---
 
-### Gouverner l'IA suppose de former ceux qui la contrôlent
+### Gouverner l'IA suppose de former ceux qui la contrôlent L'IA reprend les tâches où se formait le jugement : ce qu'un dirigeant peut organiser dès maintenant
 
 - **Date publiee :** 10 déc. 2026
 - **dateModified :** 2026-12-10
 - **Slug FR :** `fr/perspectives/ia-jugement-controle-humain.html`
 - **Slug EN :** `en/perspectives/ai-judgement-human-oversight.html`
-- **Title EN :** Governing AI means training those who oversee it
+- **Title EN :** Governing AI means training those who oversee it AI is taking over the tasks where judgement was built: what a CEO can put in place now
 - **Categorie (eyebrow) :** Perspectives · IA · Gouvernance
 - **Tags sidebar :** IA · Gouvernance · Management
 - **Keywords schema :** gouvernance IA, contrôle humain, AI Act, compétences, jugement, formation, dirigeant
