@@ -48,6 +48,8 @@ PAYLOAD="{
       \"https://${HOST}/en/perspectives/ai-governance-asset-portfolio.html\",
       \"https://${HOST}/fr/perspectives/ia-jugement-controle-humain.html\",
       \"https://${HOST}/en/perspectives/ai-judgement-human-oversight.html\",
+      \"https://${HOST}/fr/perspectives/agenda-dirigeant-priorites.html\",
+      \"https://${HOST}/en/perspectives/ceo-calendar-priorities.html\",
       \"https://${HOST}/fr/ceo-transformation-croissance-b2b-saas-data.html\",
       \"https://${HOST}/en/transformation-growth-b2b-saas-data-ceo.html\",
       \"https://${HOST}/fr/filiale-francaise-groupe-europeen-global.html\",

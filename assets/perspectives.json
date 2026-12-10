@@ -197,5 +197,23 @@
     "alt_en": "Illustration: governing AI and training those who oversee it",
     "excerpt_fr": "Le contrôle humain de l'IA suppose un jugement formé par l'expérience du métier. Les tâches que l'IA automatise étaient souvent celles où il se formait. Ce qu'un dirigeant peut organiser pour préparer ceux qui la contrôleront.",
     "excerpt_en": "Human oversight of AI requires judgement built through hands-on experience. The tasks AI now automates were often where that judgement was formed. What a CEO can do to prepare those who will oversee it."
+  },
+  {
+    "slug_fr": "agenda-dirigeant-priorites",
+    "slug_en": "ceo-calendar-priorities",
+    "title_fr": "L'agenda du dirigeant montre les priorités qu'il sert vraiment.",
+    "subtitle_fr": "Un exercice de deux semaines pour mesurer l'écart entre les priorités du trimestre et le temps qui leur est consacré.",
+    "title_en": "A CEO's calendar shows which priorities are really being served.",
+    "subtitle_en": "A two-week exercise to measure the gap between the quarter's priorities and the time actually given to them.",
+    "tags_fr": "Leadership · Stratégie · Management",
+    "tags_en": "Leadership · Strategy · Management",
+    "date_fr": "10 déc. 2026",
+    "date_en": "Dec 10, 2026",
+    "image_fr": "/assets/illus-agenda-priorites.jpg",
+    "image_en": "/assets/illus-agenda-priorites.jpg",
+    "alt_fr": "Illustration : une dirigeante répartit son temps entre les priorités du trimestre et les sollicitations de son équipe",
+    "alt_en": "Illustration: a CEO splits her time between the quarter's priorities and her team's requests",
+    "excerpt_fr": "Les urgences arrivent avec un demandeur, les priorités stratégiques rarement. Comparer deux semaines d'agenda aux priorités du trimestre mesure l'écart, et les arbitrages qui permettent de le réduire.",
+    "excerpt_en": "Urgent matters arrive with someone asking, strategic priorities rarely do. Comparing two weeks of calendar with the quarter's priorities measures the gap, and the trade-offs that close it."
   }
 ]

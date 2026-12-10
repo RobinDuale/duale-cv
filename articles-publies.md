@@ -90,6 +90,20 @@ Utiliser `class="nav-link active"` sur le lien Perspectives pour tous les nouvea
 
 ---
 
+### L'agenda du dirigeant montre les priorités qu'il sert vraiment Un exercice de deux semaines pour mesurer l'écart entre les priorités du trimestre et le temps qui leur est consacré
+
+- **Date publiee :** 10 déc. 2026
+- **dateModified :** 2026-12-10
+- **Slug FR :** `fr/perspectives/agenda-dirigeant-priorites.html`
+- **Slug EN :** `en/perspectives/ceo-calendar-priorities.html`
+- **Title EN :** A CEO's calendar shows which priorities are really being served A two-week exercise to measure the gap between the quarter's priorities and the time actually given to them
+- **Categorie (eyebrow) :** Perspectives · Leadership · Stratégie
+- **Tags sidebar :** Leadership · Stratégie · Management
+- **Keywords schema :** agenda du dirigeant, priorités stratégiques, gestion du temps, délégation, arbitrages, PME, ETI
+- **Illustration :** `/assets/illus-agenda-priorites.jpg` / `-og.jpg`
+
+---
+
 ### Gouverner l'IA suppose de former ceux qui la contrôlent L'IA reprend les tâches où se formait le jugement : ce qu'un dirigeant peut organiser dès maintenant
 
 - **Date publiee :** 10 déc. 2026

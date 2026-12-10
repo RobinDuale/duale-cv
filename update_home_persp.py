@@ -96,7 +96,8 @@ def en_file_exists(article):
 
 def main():
     articles = [a for a in json.loads(JSON_PATH.read_text(encoding="utf-8")) if not a.get("draft")]
-    top3 = sorted(articles, key=parse_date, reverse=True)[:3]
+    # A date egale, l'entree la plus loin dans le JSON (la plus recente) passe devant.
+    top3 = [a for _, a in sorted(enumerate(articles), key=lambda ia: (parse_date(ia[1]), ia[0]), reverse=True)][:3]
 
     print("3 articles selectionnes (les plus recents) :")
     for a in top3:
