@@ -167,19 +167,17 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// ── MASQUAGE DES DATES ANCIENNES (> 15 jours) ──
-// Masque VISUELLEMENT (sans supprimer du DOM / du Schema.org) la date de
-// publication au-delà de 15 jours. Calculé côté client car la fenêtre glisse
-// avec le temps : une date figée au build ne pourrait pas s'effacer plus tard.
+// ── MASQUAGE DES DATES DE PUBLICATION ──
+// Masque VISUELLEMENT (sans supprimer du DOM / du Schema.org) toute date de
+// publication. Depuis le 2026-12-10, décision de Robin : aucune date affichée,
+// quel que soit l'âge de l'article (avant : masquage au-delà de 15 jours).
 (function () {
-  var STALE_DAYS = 15;
-
   function isStale(dateStr) {
     if (!dateStr) return false;
     // Accepte l'ISO (2026-05-27 ou 2026-05-27T..) ou le format EN "May 27, 2026".
     var d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(dateStr) ? dateStr + 'T00:00:00' : dateStr);
     if (isNaN(d.getTime())) return false;
-    return (Date.now() - d.getTime()) / 86400000 > STALE_DAYS;
+    return true;
   }
   window.isDateStale = isStale;
 

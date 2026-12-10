@@ -310,4 +310,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/ai-governance-asset-portfolio.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/gouvernance-ia-portefeuille-actifs.html" />
   </url>
+  <url>
+    <loc>https://cv-robin.duale.fr/fr/perspectives/ia-jugement-controle-humain.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv-robin.duale.fr/en/perspectives/ai-judgement-human-oversight.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/ia-jugement-controle-humain.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/ai-judgement-human-oversight.html" />
+  </url>
+  <url>
+    <loc>https://cv-robin.duale.fr/en/perspectives/ai-judgement-human-oversight.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv-robin.duale.fr/en/perspectives/ai-judgement-human-oversight.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/ai-judgement-human-oversight.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/ia-jugement-controle-humain.html" />
+  </url>
 </urlset>
