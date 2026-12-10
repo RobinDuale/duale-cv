@@ -253,6 +253,7 @@ Utiliser `class="nav-link active"` sur le lien Perspectives pour tous les nouvea
 
 ### Je suis le produit
 
+- **Statut :** masqué depuis le 2026-12-10, décision de Robin. Les pages FR et EN restent en ligne en `noindex, follow`, l'entrée de `assets/perspectives.json` porte `"draft": true`, et l'article a quitté les deux index Perspectives, le sitemap, `llms.txt`, `llms-fr.txt` et `indexnow-ping.sh`. Pour le republier, défaire ces six gestes.
 - **Date publiée :** 8 avril 2026
 - **dateModified :** 2026-05-05 (ajout section Points clés / Key takeaways FR + EN ; suppression em dash dans body FR + EN)
 - **Catégorie (eyebrow) :** Perspectives · IA & Personal branding

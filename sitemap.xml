@@ -72,15 +72,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/" />
   </url>
   <url>
-    <loc>https://cv-robin.duale.fr/fr/perspectives/je-suis-le-produit.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv-robin.duale.fr/en/perspectives/i-am-the-product.html" />
-    <lastmod>2026-10-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/je-suis-le-produit.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/i-am-the-product.html" />
-  </url>
-  <url>
     <loc>https://cv-robin.duale.fr/fr/perspectives/ia-accelerateur-organisationnel.html</loc>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cv-robin.duale.fr/en/perspectives/ai-organizational-accelerator.html" />
     <lastmod>2026-10-16</lastmod>
@@ -209,15 +200,6 @@
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/" />
-  </url>
-  <url>
-    <loc>https://cv-robin.duale.fr/en/perspectives/i-am-the-product.html</loc>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv-robin.duale.fr/en/perspectives/i-am-the-product.html" />
-    <lastmod>2026-10-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://cv-robin.duale.fr/en/perspectives/i-am-the-product.html" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://cv-robin.duale.fr/fr/perspectives/je-suis-le-produit.html" />
   </url>
   <url>
     <loc>https://cv-robin.duale.fr/en/perspectives/ai-organizational-accelerator.html</loc>

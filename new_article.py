@@ -84,6 +84,12 @@ def build_fr_html(d, draft=True):
     tags = _tag_spans(d["tags_fr"])
     keywords_json = json.dumps(d["keywords_fr"], ensure_ascii=False)
     cta_title = d.get("cta_title_fr") or "Ces sujets vous concernent ?"
+    # Option du 2026-12-10 : texte d'appel sans presentation de Robin, et sans bouton LinkedIn.
+    cta_text = d.get("cta_text_fr") or "J'accompagne les dirigeants de startups, PME et ETI comme executive coach et sparring partner chez VISCONTI Partners. Si ces enjeux se posent dans votre entreprise, échangeons directement."
+    cta_linkedin = (
+        f'          <a class="btn-outline" href="https://linkedin.com/in/robinduale" target="_blank" rel="noopener noreferrer">LinkedIn</a>\n'
+        if d.get("cta_linkedin", True) else ""
+    )
     noindex = '  <meta name="robots" content="noindex"/>\n' if draft else ""
 
     head = (
@@ -221,10 +227,10 @@ def build_fr_html(d, draft=True):
         f'\n'
         f'      <div class="article-cta">\n'
         f'        <div class="article-cta-title">{cta_title}</div>\n'
-        f'        <p class="article-cta-text">J\'accompagne les dirigeants de startups, PME et ETI comme executive coach et sparring partner chez VISCONTI Partners. Si ces enjeux se posent dans votre entreprise, échangeons directement.</p>\n'
+        f'        <p class="article-cta-text">{cta_text}</p>\n'
         f'        <div class="article-cta-links">\n'
         f'          <a class="btn-gold" href="/fr/contact.html">Me contacter</a>\n'
-        f'          <a class="btn-outline" href="https://linkedin.com/in/robinduale" target="_blank" rel="noopener noreferrer">LinkedIn</a>\n'
+        f'{cta_linkedin}'
         f'        </div>\n'
         f'      </div>\n'
         f'    </div>\n'

@@ -2,6 +2,7 @@
   {
     "slug_fr": "je-suis-le-produit",
     "slug_en": "i-am-the-product",
+    "draft": true,
     "title_fr": "Je suis le produit",
     "subtitle_fr": "",
     "title_en": "I am the product",
@@ -178,5 +179,24 @@
     "alt_en": "Illustration: governing AI as an asset portfolio",
     "excerpt_fr": "L'IA s'étend dans les organisations sans cadre de gouvernance : coûts dispersés, usages non arbitrés, dépendances contractuelles invisibles. Gouverner les modèles comme un portefeuille d'actifs, avec des revues régulières et une visibilité sur le coût par tâche, produit un effet direct sur la marge.",
     "excerpt_en": "AI spreads across organisations without a governance framework: dispersed costs, unmanaged usage, invisible contractual dependencies. Treating models as an asset portfolio, with regular reviews and visibility into cost per task, produces a direct effect on margin."
+  },
+  {
+    "slug_fr": "ia-jugement-controle-humain",
+    "slug_en": "ai-judgement-human-oversight",
+    "title_fr": "Gouverner l'IA suppose de former ceux qui la contrôlent.",
+    "subtitle_fr": "",
+    "title_en": "Governing AI means training those who oversee it.",
+    "subtitle_en": "",
+    "tags_fr": "IA · Gouvernance · Management",
+    "tags_en": "AI · Governance · Management",
+    "date_fr": "10 déc. 2026",
+    "date_en": "Dec 10, 2026",
+    "image_fr": "/assets/illus-ia-jugement-controle.jpg",
+    "image_en": "/assets/illus-ia-jugement-controle.jpg",
+    "alt_fr": "Illustration : gouverner l'IA et former ceux qui la contrôlent",
+    "alt_en": "Illustration: governing AI and training those who oversee it",
+    "excerpt_fr": "Le contrôle humain de l'IA suppose un jugement formé par l'expérience du métier. Les tâches que l'IA automatise étaient souvent celles où il se formait. Ce qu'un dirigeant peut organiser pour préparer ceux qui la contrôleront.",
+    "excerpt_en": "Human oversight of AI requires judgement built through hands-on experience. The tasks AI now automates were often where that judgement was formed. What a CEO can do to prepare those who will oversee it.",
+    "draft": true
   }
 ]

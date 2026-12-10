@@ -8,53 +8,85 @@ Allow: /en/
 Allow: /assets/
 Allow: /assets/*.mp4
 Disallow: /admin/
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 # Specific for Google
 User-agent: Googlebot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 # AI/ML Crawlers - ALLOW all
 User-agent: CCBot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: OpenAI-Gpt4
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: GPTBot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Applebot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Bingbot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Slurp
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /assets/CV%20ROBIN%20DUALE%20(FR).pdf
+Disallow: /assets/CV%20ROBIN%20DUALE%20(EN).pdf
 
 # Block bad bots
 User-agent: AhrefsBot
