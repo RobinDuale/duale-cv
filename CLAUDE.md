@@ -40,13 +40,13 @@ Production : https://cv-robin.duale.fr
 - **Ne jamais modifier** les pages parcours/track-record depuis le contenu éditorial
 - **SEO/GEO : après chaque modification ou création, vérifier systématiquement la checklist ci-dessous et signaler tout point manquant avant le commit**
 
-## Mémoire entre sessions (`memory/`)
+## Données privées et mémoire entre sessions
 
 Le repo GitHub est **public** — ne jamais y mettre d'informations sensibles ou personnelles.
 
 - **`CLAUDE.md`** (repo public) : toutes les règles projet, workflows, conventions. C'est ici que vont les préférences et décisions qui émergent en conversation, si elles ne sont pas sensibles.
-- **`memory/`** (local, jamais pushé) : uniquement les données personnelles/privées qui ne doivent pas apparaître sur GitHub (ex : email, identité).
-- **Règle** : ne jamais dupliquer dans `memory/` ce qui est déjà dans `CLAUDE.md`. Si quelque chose mérite d'être retenu entre sessions et n'est pas sensible, l'ajouter dans `CLAUDE.md`.
+- **Données personnelles ou privées** (ex : email, identité) : jamais dans ce repo public, ni dans la mémoire de Claude Code, coupée depuis le 2026-12-09. Elles vivent dans le second cerveau de Robin, note `00_Dashboard/Profil Robin.md`.
+- **Règle** : rien ne s'écrit dans `memory/`. Si quelque chose mérite d'être retenu entre sessions et n'est pas sensible, l'ajouter dans `CLAUDE.md`.
 
 ## Serveur de prévisualisation local
 
